@@ -1,0 +1,12 @@
+# Local Data Logs
+data/sensor_data.csv
+
+# Python Virtual Environments & Caches
+__pycache__/
+*.pyc
+.venv/
+env/
+
+# OS Specific Files
+.DS_Store
+Thumbs.db
